@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mace_click_switcher",
+  "version": "${version}",
+  "name": "Mace Click Switcher",
+  "description": "First left click attacks, second quick left click selects hotbar slot 3, third left click attacks with the selected item.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.pikachu.maceclickswitcher.MaceClickSwitcherClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
